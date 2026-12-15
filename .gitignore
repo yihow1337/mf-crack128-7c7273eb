@@ -1,0 +1,26 @@
+# the entry is main.py alone: keep generated and local files out of the repo
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# scratch: test inputs, expected answers, program output, timings
+tests/
+staged/
+outbox/
+out/
+run*/
+*.in
+*.out
+*.expected
+*.log
+*.tar.gz
+transcripts/
+wallet.json
+
+# editor and OS droppings
+.vscode/
+.idea/
+.DS_Store
+*.swp
